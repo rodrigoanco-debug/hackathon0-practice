@@ -1,4 +1,6 @@
 # Integrantes
 
-- Nombre pendiente
-- Rol pendiente
+* Nombre pendiente
+* Rol pendiente
+* Rodrigo
+
